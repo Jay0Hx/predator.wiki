@@ -12,6 +12,8 @@ The 'leaderboard' menu is the first menu within predator, originally used as a d
 - Each driver has their own drop down (Image detailed below). Within each driver's drop down you are presented with a range of options such as: '_Spectate_', '_Steal Name_' and '_Teleport Too_'. 
 - If the user is an AI car, you can do more: '_Force Jump_', '_Launch Up_', _Skid Off Track_' and '_Make retarded_'.</br>
 
+# Drivers options breakdown:
+
 **EXAMPLE IMAGE OF DRIVER OPTIONS**:
 <div align="center">
 <a href="https://discord.gg/fZDeS4vtqV">
