@@ -23,7 +23,7 @@ The 'leaderboard' menu is the first menu within predator, originally used as a d
 > **Skid Off Track**: This will fling the driver randomly off of the track.<br>
 > **Make retarded**: This makes the driver have 0 skill and they struggle to drive in a straight line.<br>
 
-**EXAMPLE IMAGE OF DRIVER OPTIONS**:
+**EXAMPLE IMAGE OF DRIVER OPTIONS + INFORMATION ABOUT EACH DRIVER**:
 <div align="center">
 <a href="https://discord.gg/fZDeS4vtqV">
 <img src=https://github.com/Jay0Hx/predator/assets/119745695/b6769564-b7e1-45ef-bcb5-858c8523b205" alt="predator_file_structure">
