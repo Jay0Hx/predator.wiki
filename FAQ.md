@@ -8,3 +8,15 @@
 </a> <br>
 <strong>YOUR FILE STRUCTURE SHOULD LOOK LIKE THIS</strong>: '\common\assettocorsa\apps\lua\predator' <br>
 </div>
+
+
+
+# Frequently Asked Questions
+- [Are you thinking what I'm thinking?](#are-you-thinking-what-i'm-thinking)
+
+<a name="are-you-thinking-what-i'm-thinking"></a>
+## Are you thinking what I'm thinking?
+
+I think so, Brain. But would the villains really have gotten away with it, if it weren't for those pesky kids and their dog
+
+<cite>Pinky</cite>
