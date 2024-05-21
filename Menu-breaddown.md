@@ -37,6 +37,10 @@ The 'leaderboard' menu is the first menu within predator, originally used as a d
 - Every option is broken down into relevant lists, 'Gears', 'Fuel', 'Handling' and 'Vehicle relative position manipulator'. With-in this guide I will break down each drop down and detail each feature within.
 - Any options that I wasnt able to easily fit within a category are listed below the dropdowns.<br>
 
+**Gears**:<br>
+> **Lock Selected Gear**: This will allow you to lock which ever gear you select in the chosen gear slider.<br>
+> **Chosen Gear Slider**: This slider allows you to select which gear you would like to force the car into.<br>
+
 **EXAMPLE IMAGE OF WHAT THIS ISSUE LOOKS LIKE**:
 <div align="center">
 <a href="https://discord.gg/fZDeS4vtqV">
