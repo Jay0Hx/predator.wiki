@@ -6,6 +6,8 @@
 - This issue occurs when the directory/app-folder in named incorrectly.
 - You need to ensure that the file you extracted is called 'predator'
 
+
+EXAMPLE IMAGE OF WHAT THIS ISSUE LOOKS LIKE:
 <div align="center">
 <a href="https://discord.gg/fZDeS4vtqV">
 <img src="https://github.com/Jay0Hx/predator/assets/119745695/a2317b34-4814-4622-b6d9-c24cb6984276" alt="predator_faq_1">
