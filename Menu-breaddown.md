@@ -17,7 +17,7 @@
 <cite>This is known issue due to how GitHub names files upon download.</cite>
 
 <a name="vehicle-menu"></a>
-## A breakdown of the 'Leaderboard' menu and all of it's features.
+## Predator's vehicle menu and all of its features broken down.
 - This issue occurs when the directory/app-folder in named incorrectly.
 - You need to ensure that the file you extracted is called 'predator'
 - Your file structure should look like this: '_\common\assettocorsa\apps\lua\predator_'
@@ -30,7 +30,7 @@
 <cite>This is known issue due to how GitHub names files upon download.</cite>
 
 <a name="auto-pilot-menu"></a>
-## A breakdown of the 'Leaderboard' menu and all of it's features.
+## Welcome to the auto-pilot breakdown.
 - This issue occurs when the directory/app-folder in named incorrectly.
 - You need to ensure that the file you extracted is called 'predator'
 - Your file structure should look like this: '_\common\assettocorsa\apps\lua\predator_'
