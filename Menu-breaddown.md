@@ -1,5 +1,7 @@
 # A breakdown of predator menu and all it's features.
-- [Why does my menu not load correctly in-game?](#why-wont-my-menu-load-in-game)
+- [Leaderboard](#why-wont-my-menu-load-in-game)
+- [Vehicle](#why-wont-my-menu-load-in-game)
+- [Auto-pilot](#why-wont-my-menu-load-in-game)
 
 <a name="why-wont-my-menu-load-in-game"></a>
 ## Why does my menu not load correctly in-game?
