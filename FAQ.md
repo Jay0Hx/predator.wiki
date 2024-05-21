@@ -1,5 +1,3 @@
 **Q**: How do I fix my menu not loading in-game?
 **A**: Make sure to name the files correctly as listed in the installation guide.
-![predator_issue](https://github.com/Jay0Hx/predator/assets/119745695/1aee54a1-a5f8-41b6-af42-e89b401e4dbc)
-
-
+![pred](https://github.com/Jay0Hx/predator/assets/119745695/a2317b34-4814-4622-b6d9-c24cb6984276)
