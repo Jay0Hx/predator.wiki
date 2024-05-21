@@ -21,4 +21,4 @@
 </a> <br>
 </div>
 
-<cite>Pinky</cite>
+<cite>This is known issue due to how GitHub names files upon download.</cite>
