@@ -53,8 +53,17 @@ The 'leaderboard' menu is the first menu within predator, originally used as a d
 > **Braking slider**: This allows you to increase the braking power of your car and stop faster.<br>
 
 **Vehicle relative position manipulator**:<br>
-> **X Slider**: This allows you to increase the braking power of your car and stop faster.<br>
-> **X Slider**: This allows you to increase the braking power of your car and stop faster.<br>
+> **X Slider**: Move your car on the X axis. - Reset button sets value back to 0<br>
+> **Y Slider**: Move your car on the Y axis. - Reset button sets value back to 0<br>
+> **Z Slider**: Move your car on the Z axis. - Reset button sets value back to 0<br>
+> **Trigger current values**: This will make your car move according to the values set in the X, Y and Z sliders.<br>
+> **Lil squat**: Makes your car slightly squat.<br>
+> **Squat**: Makes your car do a big squat.<br>
+> **Hop**: Makes your car do a very small jump.<br>
+> **Leap**: Makes your car do a big jump.<br>
+
+**Other options**:<br>
+> **Disable boy and engine damage**: Fixes your car every tick meaning you cant get physical or engine related damage.<br>
 
 **EXAMPLE IMAGE OF WHAT THIS ISSUE LOOKS LIKE**:
 <div align="center">
