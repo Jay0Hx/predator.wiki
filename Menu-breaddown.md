@@ -12,8 +12,10 @@ The 'leaderboard' menu is the first menu within predator, originally used as a d
 - Each driver has their own drop down (Image detailed below). Within each driver's drop down you are presented with a range of options such as: '_Spectate_', '_Steal Name_' and '_Teleport Too_'. 
 - If the user is an AI car, you can do more: '_Force Jump_', '_Launch Up_', _Skid Off Track_' and '_Make retarded_'.</br>
 
+
+
 **Driver Options**:<br>
-> **Spectate**: Spectate the driver using your own camera.<br>
+> ![spectate](https://github.com/Jay0Hx/predator/assets/119745695/81cb4b8e-bbca-4868-a7ba-8236a5ee4952) **Spectate**: Spectate the driver using your own camera.<br>
 > **Steal Name**: Changes your name to that of the target.<br>
 > **Teleport too**: Teleport your car inside the target's car.<br>
 
