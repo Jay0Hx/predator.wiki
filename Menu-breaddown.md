@@ -36,6 +36,7 @@ The 'leaderboard' menu is the first menu within predator, originally used as a d
 - Within predator's vehicle menu you will find a range of features relating to vehicle manipulation.
 - Every option is broken down into relevant lists, 'Gears', 'Fuel', 'Handling' and 'Vehicle relative position manipulator'. With-in this guide I will break down each drop down and detail each feature within.
 - Any options that I wasnt able to easily fit within a category are listed below the dropdowns.<br>
+
 **EXAMPLE IMAGE OF WHAT THIS ISSUE LOOKS LIKE**:
 <div align="center">
 <a href="https://discord.gg/fZDeS4vtqV">
@@ -43,9 +44,6 @@ The 'leaderboard' menu is the first menu within predator, originally used as a d
 </a> <br>
 </div>
 <cite>This is known issue due to how GitHub names files upon download.</cite>
-
-
-
 
 <a name="auto-pilot-menu"></a>
 ## Welcome to the auto-pilot breakdown.
