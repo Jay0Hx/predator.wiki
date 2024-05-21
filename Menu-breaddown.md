@@ -41,6 +41,10 @@ The 'leaderboard' menu is the first menu within predator, originally used as a d
 > **Lock Selected Gear**: This will allow you to lock which ever gear you select in the chosen gear slider.<br>
 > **Chosen Gear Slider**: This slider allows you to select which gear you would like to force the car into.<br>
 
+**Fuel**:<br>
+> **Freeze Fuel Amount**: This toggle button allows you to lock the fuel you have chosen on your slider.<br>
+> **Fuel slider**: This slider let's you choose how much fuel you want in your car at any time.<br>
+
 **EXAMPLE IMAGE OF WHAT THIS ISSUE LOOKS LIKE**:
 <div align="center">
 <a href="https://discord.gg/fZDeS4vtqV">
