@@ -1,5 +1,5 @@
 ```sh
-Q: How do I fix my menu not loading in-game?
+Q: Why does my menu not load correctly in-game?
 A: Make sure to name the files correctly as listed in the installation guide.
 ```
 <div align="center">
