@@ -2,7 +2,7 @@
 
 ```
 <div align="center">
-Q: Why does my menu not load correctly in-game?
+Q: Why does my menu not load correctly in-game? <br>
 A: Make sure to name the files correctly as listed in the installation guide.
 YOUR FILE STRUCTURE SHOULD LOOK LIKE THIS: '\common\assettocorsa\apps\lua\predator'
   <a href="https://discord.gg/fZDeS4vtqV">
