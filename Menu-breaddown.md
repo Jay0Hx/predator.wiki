@@ -75,13 +75,21 @@ The 'leaderboard' menu is the first menu within predator, originally used as a d
 
 <a name="auto-pilot-menu"></a>
 ## Welcome to the auto-pilot breakdown.
-- This issue occurs when the directory/app-folder in named incorrectly.
-- You need to ensure that the file you extracted is called 'predator'
-- Your file structure should look like this: '_\common\assettocorsa\apps\lua\predator_'
-**EXAMPLE IMAGE OF WHAT THIS ISSUE LOOKS LIKE**:
+- There are a few features in auto-pilot mainly allowing you to set it up and leave it alone.
+- Auto-pilot is designed to win races for you.<br>
+
+**Auto pilot features**:<br>
+> **Enable auto pilot**: This toggle button enables or disables auto-pilot based on the settings of the sliders.<br>
+> **Automatically calculate top speed**: This will figure out the top speed of your car as you drive.<br>
+> **AI Skill slider**: From 0% to 100%, you can adjust how precise your AI drives for you.<br>
+> **AI Aggressiveness slider**: From 0% to 100%, This will decide how aggressively your driver takes corners and overtakes.<br>
+> **AI Grip slider**: Adjust how much extra grip your car should have while AI is driving.<br>
+> **AI Top speed limit slider**: Allows you to set a top speed if you want to force your car to be slower than others.<br>
+
+**EXAMPLE IMAGE OF WHAT THE AUTO PILOT MENU LOOKS LIKE**:
 <div align="center">
 <a href="https://discord.gg/fZDeS4vtqV">
 <img src=https://github.com/Jay0Hx/predator/assets/119745695/b448ce45-e115-4ee9-a467-af76777c2154" alt="predator_file_structure">
 </a> <br>
 </div>
-<cite>This is known issue due to how GitHub names files upon download.</cite>
+<cite>The AI menu is designed to literally win races for you, it will drive the track based on the AI splines. keep in mind the AI feature might not work on custom maps, it only works if AI splines have been integrated by the dev of that map.</cite>
