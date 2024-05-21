@@ -3,7 +3,7 @@
 
 <a name="why-wont-my-menu-load-in-game"></a>
 ## Why does my menu not load correctly in-game?
-Answer: Make sure to name the files correctly as listed in the installation guide. <br>
+- Make sure to name the files correctly as listed in the installation guide. <br>
 
 <div align="center">
 <a href="https://discord.gg/fZDeS4vtqV">
