@@ -5,8 +5,7 @@
 ## Why does my menu not load correctly in-game?
 - This issue occurs when the directory/app-folder in named incorrectly.
 - You need to ensure that the file you extracted is called 'predator'
-- Your file structure should look like this: '\common\assettocorsa\apps\lua\predator'
-
+- Your file structure should look like this: '_\common\assettocorsa\apps\lua\predator_'
 
 **EXAMPLE IMAGE OF WHAT THIS ISSUE LOOKS LIKE**:
 <div align="center">
