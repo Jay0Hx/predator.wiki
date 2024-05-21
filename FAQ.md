@@ -1,3 +1,5 @@
+Welcome to the official predator FAQ! Here I will be adding a list of different questions that are commonly asked within my discord and answering them. In-doing this I'm hoping to allow for a smooth operation for newer members.
+
 <div align="center">
 <strong>Q</strong>: Why does my menu not load correctly in-game? <br>
 <strong>A</strong>: Make sure to name the files correctly as listed in the installation guide. <br>
