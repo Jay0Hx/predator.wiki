@@ -65,13 +65,13 @@ The 'leaderboard' menu is the first menu within predator, originally used as a d
 **Other options**:<br>
 > **Disable boy and engine damage**: Fixes your car every tick meaning you cant get physical or engine related damage.<br>
 
-**EXAMPLE IMAGE OF WHAT THIS ISSUE LOOKS LIKE**:
+**EXAMPLE IMAGE OF WHAT THE VEHICLE MENU LOOKS LIKE**:
 <div align="center">
 <a href="https://discord.gg/fZDeS4vtqV">
 <img src=https://github.com/Jay0Hx/predator/assets/119745695/f26c5410-9869-4085-b2d1-c403844d23b9" alt="predator_file_structure">
 </a> <br>
 </div>
-<cite>This is known issue due to how GitHub names files upon download.</cite>
+<cite>The vehicle menu contains many useful features of which can be used to make your car the fastest on the track. If you are looking to remain undetected while using predator it is advised that you do not add too much braking, power or downforce as it can become pretty obvious when you are setting laps 20 seconds faster than everyone else.</cite>
 
 <a name="auto-pilot-menu"></a>
 ## Welcome to the auto-pilot breakdown.
