@@ -15,7 +15,7 @@ The 'leaderboard' menu is the first menu within predator, originally used as a d
 
 
 **Driver Options**:<br>
-> ![spectate](https://github.com/Jay0Hx/predator/assets/119745695/81cb4b8e-bbca-4868-a7ba-8236a5ee4952) **Spectate**: Spectate the driver using your own camera.<br>
+> **Spectate**: Spectate the driver using your own camera.<br>
 > **Steal Name**: Changes your name to that of the target.<br>
 > **Teleport too**: Teleport your car inside the target's car.<br>
 
