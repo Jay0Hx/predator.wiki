@@ -1,4 +1,4 @@
-# Frequently Asked Questions
+# A breakdown of predator menu and all it's features.
 - [Why does my menu not load correctly in-game?](#why-wont-my-menu-load-in-game)
 
 <a name="why-wont-my-menu-load-in-game"></a>
