@@ -1,4 +1,8 @@
-## Welcome to the official predator FAQ! Here I will be adding a list of different questions that are commonly asked within my discord and answering them. In-doing this I'm hoping to allow for a smooth operation for newer members.
+# Frequently Asked Questions
+- [Are you thinking what I'm thinking?](#are-you-thinking-what-i'm-thinking)
+
+<a name="are-you-thinking-what-i'm-thinking"></a>
+## Are you thinking what I'm thinking?
 
 <div align="center">
 <strong>Q</strong>: Why does my menu not load correctly in-game? <br>
@@ -8,15 +12,5 @@
 </a> <br>
 <strong>YOUR FILE STRUCTURE SHOULD LOOK LIKE THIS</strong>: '\common\assettocorsa\apps\lua\predator' <br>
 </div>
-
-
-
-# Frequently Asked Questions
-- [Are you thinking what I'm thinking?](#are-you-thinking-what-i'm-thinking)
-
-<a name="are-you-thinking-what-i'm-thinking"></a>
-## Are you thinking what I'm thinking?
-
-I think so, Brain. But would the villains really have gotten away with it, if it weren't for those pesky kids and their dog
 
 <cite>Pinky</cite>
