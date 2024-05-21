@@ -13,7 +13,7 @@
 
 
 
-**EXAMPLE IMAGE OF **:
+**EXAMPLE IMAGE OF DRIVER OPTIONS**:
 <div align="center">
 <a href="https://discord.gg/fZDeS4vtqV">
 <img src=https://github.com/Jay0Hx/predator/assets/119745695/b6769564-b7e1-45ef-bcb5-858c8523b205" alt="predator_file_structure">
