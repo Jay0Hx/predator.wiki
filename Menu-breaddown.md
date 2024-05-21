@@ -12,8 +12,6 @@ The 'leaderboard' menu is the first menu within predator, originally used as a d
 - Each driver has their own drop down (Image detailed below). Within each driver's drop down you are presented with a range of options such as: '_Spectate_', '_Steal Name_' and '_Teleport Too_'. 
 - If the user is an AI car, you can do more: '_Force Jump_', '_Launch Up_', _Skid Off Track_' and '_Make retarded_'.</br>
 
-
-
 **Driver Options**:<br>
 > **Spectate**: Spectate the driver using your own camera.<br>
 > **Steal Name**: Changes your name to that of the target.<br>
@@ -41,7 +39,7 @@ The 'leaderboard' menu is the first menu within predator, originally used as a d
 **EXAMPLE IMAGE OF WHAT THIS ISSUE LOOKS LIKE**:
 <div align="center">
 <a href="https://discord.gg/fZDeS4vtqV">
-<img src=https://github.com/Jay0Hx/PredatorV1/assets/119745695/5322e994-d2b8-40d3-ab62-a3a2abf5e08d" alt="predator_file_structure">
+<img src=https://github.com/Jay0Hx/predator/assets/119745695/f26c5410-9869-4085-b2d1-c403844d23b9" alt="predator_file_structure">
 </a> <br>
 </div>
 <cite>This is known issue due to how GitHub names files upon download.</cite>
