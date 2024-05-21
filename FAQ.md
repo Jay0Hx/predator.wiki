@@ -3,7 +3,8 @@
 
 <a name="why-wont-my-menu-load-in-game"></a>
 ## Why does my menu not load correctly in-game?
-- Make sure to name the files correctly as listed in the installation guide. <br>
+- This issue occurs when the directory/app-folder in named incorrectly.
+- You need to ensure that the file you extracted is called 'predator'
 
 <div align="center">
 <a href="https://discord.gg/fZDeS4vtqV">
