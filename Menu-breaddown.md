@@ -8,18 +8,13 @@
 - The leaderboard menu is the place on predator where you can find every single connected driver within your session with information on what car they are driving, what their name is, race position and more!
 - Each driver has their own drop down (Image detailed below). Within each driver's drop down you are presented with a range of options such as: 'Spectate', 'Steal Name' and 'Teleport Too'. If the user is an AI car, you can do more: 'Force Jump', 'Launch Up', Skid Off Track' and 'Make retarded'.</br>
 
-
-
-
-
-
 **EXAMPLE IMAGE OF DRIVER OPTIONS**:
 <div align="center">
 <a href="https://discord.gg/fZDeS4vtqV">
 <img src=https://github.com/Jay0Hx/predator/assets/119745695/b6769564-b7e1-45ef-bcb5-858c8523b205" alt="predator_file_structure">
 </a> <br>
 </div>
-<cite>This is known issue due to how GitHub names files upon download.</cite>
+<cite>The drivers menu is one of the most useful within predator, with great options for gaining first place in any and all races.</cite>
 
 <a name="vehicle-menu"></a>
 ## Predator's vehicle menu and all of its features broken down.
