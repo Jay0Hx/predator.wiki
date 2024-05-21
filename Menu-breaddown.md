@@ -1,10 +1,10 @@
 # A breakdown of predator menu and all it's features.
-- [Leaderboard](#why-wont-my-menu-load-in-game)
+- [Leaderboard](#leaderboard-menu)
 - [Vehicle](#why-wont-my-menu-load-in-game)
 - [Auto-pilot](#why-wont-my-menu-load-in-game)
 
-<a name="why-wont-my-menu-load-in-game"></a>
-## Why does my menu not load correctly in-game?
+<a name="leaderboard-menu"></a>
+## A breakdown of the 'Leaderboard' menu and all of it's features.
 - This issue occurs when the directory/app-folder in named incorrectly.
 - You need to ensure that the file you extracted is called 'predator'
 - Your file structure should look like this: '_\common\assettocorsa\apps\lua\predator_'
