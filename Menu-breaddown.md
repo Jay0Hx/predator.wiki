@@ -31,7 +31,7 @@ The 'leaderboard' menu is the first menu within predator, originally used as a d
 <img src=https://github.com/Jay0Hx/predator/assets/119745695/b6769564-b7e1-45ef-bcb5-858c8523b205" alt="predator_file_structure">
 </a> <br>
 </div>
-<cite>The drivers menu is one of the most useful within predator, with great options for gaining first place in any and all races.</cite>
+<cite>The drivers menu is one of the most useful within predator, with great options for gaining first place in any and all races. If you have any suggestion relating to adding features or fixing bugs for the leaderboard menu, please feel free to raise this in the 'suggestions' channel within my discord! </cite>
 
 <a name="vehicle-menu"></a>
 ## Predator's vehicle menu and all of its features broken down.
