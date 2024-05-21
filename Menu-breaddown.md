@@ -44,6 +44,9 @@ The 'leaderboard' menu is the first menu within predator, originally used as a d
 </div>
 <cite>This is known issue due to how GitHub names files upon download.</cite>
 
+
+
+
 <a name="auto-pilot-menu"></a>
 ## Welcome to the auto-pilot breakdown.
 - This issue occurs when the directory/app-folder in named incorrectly.
@@ -52,7 +55,7 @@ The 'leaderboard' menu is the first menu within predator, originally used as a d
 **EXAMPLE IMAGE OF WHAT THIS ISSUE LOOKS LIKE**:
 <div align="center">
 <a href="https://discord.gg/fZDeS4vtqV">
-<img src=https://github.com/Jay0Hx/PredatorV1/assets/119745695/5322e994-d2b8-40d3-ab62-a3a2abf5e08d" alt="predator_file_structure">
+<img src=https://github.com/Jay0Hx/predator/assets/119745695/b448ce45-e115-4ee9-a467-af76777c2154" alt="predator_file_structure">
 </a> <br>
 </div>
 <cite>This is known issue due to how GitHub names files upon download.</cite>
