@@ -45,6 +45,17 @@ The 'leaderboard' menu is the first menu within predator, originally used as a d
 > **Freeze Fuel Amount**: This toggle button allows you to lock the fuel you have chosen on your slider.<br>
 > **Fuel slider**: This slider let's you choose how much fuel you want in your car at any time.<br>
 
+**Handling**:<br>
+> **Optimal tire temperatures**: This will force the tires to be the correct temps at all times.<br>
+> **Force DRS**: This will attempt to override server settings and allow your car to use DRS.<br>
+> **Downforce slider**: Add downforce (in KG) to your vehicle, max is 1000KG.<br>
+> **Power slider**: This will allow you to multiply your cars power above the base value.<br>
+> **Braking slider**: This allows you to increase the braking power of your car and stop faster.<br>
+
+**Vehicle relative position manipulator**:<br>
+> **X Slider**: This allows you to increase the braking power of your car and stop faster.<br>
+> **X Slider**: This allows you to increase the braking power of your car and stop faster.<br>
+
 **EXAMPLE IMAGE OF WHAT THIS ISSUE LOOKS LIKE**:
 <div align="center">
 <a href="https://discord.gg/fZDeS4vtqV">
